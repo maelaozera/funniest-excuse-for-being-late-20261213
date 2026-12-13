@@ -14,6 +14,8 @@ Running `main.py` writes a single one-line excuse to `/output/entry.txt`
 python3 main.py
 ```
 
+Running `python3 main.py` writes the one-line entry to `/output/entry.txt`.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
